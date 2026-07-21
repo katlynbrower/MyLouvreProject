@@ -1,0 +1,48 @@
+a:visited {
+ color: #ff99ff;
+}
+
+li::first-letter {
+ font-size: 150%;
+}
+
+#marqueeback {
+background-color: #8a00e6;
+color: #ffe6ff;
+font style: goudy old style;
+padding: 15px;
+}
+
+.section1 {
+border: 2px double black;
+padding: 10px;
+margin: 10px;
+color: #7a00cc;
+background-color: lavender;
+}
+
+.image {
+border: 2px double black;
+padding: 10px;
+margin: 10px;
+width: 1500px;
+background-color: lavender;
+}
+
+.list {
+margin-align: left;
+border: 2px double black;
+padding: 10px;
+margin: 10px;
+width: 1500px;
+background-color: lavender;
+}
+
+.sources {
+border: 2px double black;
+padding: 5px;
+margin: 5px;
+color: black;
+width: 1000px;
+background-color: lavender;
+}
